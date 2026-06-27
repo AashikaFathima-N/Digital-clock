@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Time Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌍 Global Time Hub</h1>
+
+    <div class="selector">
+        <select id="citySelect">
+            <option value="Asia/Kolkata">Chennai</option>
+            <option value="Europe/London">London</option>
+            <option value="America/New_York">New York</option>
+            <option value="Asia/Tokyo">Tokyo</option>
+            <option value="Asia/Dubai">Dubai</option>
+            <option value="Australia/Sydney">Sydney</option>
+        </select>
+    </div>
+
+    <div class="main-clock">
+        <div id="cityName">Chennai</div>
+        <div id="time">00:00:00</div>
+        <div id="date">Date</div>
+    </div>
+
+    <h2>World Clocks</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🇮🇳 Chennai</h3>
+            <p id="india"></p>
+        </div>
+
+        <div class="card">
+            <h3>🇬🇧 London</h3>
+            <p id="london"></p>
+        </div>
+
+        <div class="card">
+            <h3>🇺🇸 New York</h3>
+            <p id="newyork"></p>
+        </div>
+
+        <div class="card">
+            <h3>🇯🇵 Tokyo</h3>
+            <p id="tokyo"></p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
